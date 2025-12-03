@@ -7,9 +7,21 @@ import Header from '../Header'
 class Home extends Component {
   render() {
     return (
-      <div>
+      <div className="homeContainer">
         <Header />
-        <h1>Home</h1>
+        <div className="homeInsideContainer">
+          <div className="home">
+            <h1 className="homeHeading">Find The Job That Fits Your Life</h1>
+            <p className="homePara">
+              Millions of people are searching for jobs,salary
+              information,company reviews.Find the job that fits your abilities
+              and potential.
+            </p>
+            <button className="homeButton" type="button">
+              Find Jobs
+            </button>
+          </div>
+        </div>
       </div>
     )
   }

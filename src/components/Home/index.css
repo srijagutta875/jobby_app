@@ -1,0 +1,39 @@
+.homeContainer {
+  height: 100vh;
+  width: 100vw;
+  background-color: #000000;
+  margin-top: 0px;
+  padding-top: 0px;
+}
+.homeInsideContainer {
+  min-height: calc(100vh - 10vh); 
+  width: 100%;
+  background-image: url('https://assets.ccbp.in/frontend/react-js/home-lg-bg.png');
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+}
+.home {
+  margin-top: 15vh;
+  margin-left: 30px;
+  height: auto;
+  width: 50vw;
+}
+.homeHeading {
+  color: #f1f5f9;
+  font-size: 60px;
+}
+.homePara {
+  color: #f1f5f9;
+  font-size: 25px;
+}
+.homeButton {
+  color: #f8fafc;
+  background-color: #6366f1;
+  height: 40px;
+  width: 120px;
+  border-style: none;
+  border-radius: 5px;
+  margin-top: 30px;
+}
