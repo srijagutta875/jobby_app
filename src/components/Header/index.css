@@ -1,0 +1,32 @@
+.headerContainer {
+  width: 100vw;
+  height: 10vh;
+  background-color: #272727;
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.websiteLogo {
+  height: 30px;
+  width: 100px;
+}
+.itemsList {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  list-style-type: none;
+  color: #f8fafc;
+}
+.listItem {
+  margin-right: 10px;
+}
+.logoutButton {
+  color: #f8fafc;
+  background-color: #6366f1;
+  height: 30px;
+  width: 100px;
+  border-style: none;
+  border-radius: 5px;
+}
