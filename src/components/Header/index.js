@@ -14,11 +14,13 @@ class Header extends Component {
   render() {
     return (
       <div className="headerContainer">
-        <img
-          src="https://assets.ccbp.in/frontend/react-js/logo-img.png"
-          alt="website logo"
-          className="websiteLogo"
-        />
+        <Link to="/">
+          <img
+            src="https://assets.ccbp.in/frontend/react-js/logo-img.png"
+            alt="website logo"
+            className="websiteLogo"
+          />
+        </Link>
         <ul className="itemsList">
           <li className="listItem">
             <Link to="/" className="linkItems">
@@ -31,14 +33,17 @@ class Header extends Component {
               Jobs
             </Link>
           </li>
+
+          <li className="logoutItem">
+            <button
+              type="button"
+              className="logoutButton"
+              onClick={this.logoutButton}
+            >
+              Logout
+            </button>
+          </li>
         </ul>
-        <button
-          type="button"
-          className="logoutButton"
-          onClick={this.logoutButton}
-        >
-          Logout
-        </button>
       </div>
     )
   }

@@ -7,6 +7,11 @@ import {Link} from 'react-router-dom'
 import Header from '../Header'
 
 class Home extends Component {
+  jobsButton = () => {
+    const {history} = this.props
+    history.push('/jobs')
+  }
+
   render() {
     return (
       <div className="homeContainer">
@@ -19,7 +24,11 @@ class Home extends Component {
               information,company reviews.Find the job that fits your abilities
               and potential.
             </p>
-            <button className="homeButton" type="button">
+            <button
+              type="button"
+              className="homeButton"
+              onClick={this.jobsButton}
+            >
               <Link to="/jobs" className="joblinkItem">
                 Find Jobs
               </Link>

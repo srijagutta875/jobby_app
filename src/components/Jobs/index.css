@@ -4,4 +4,136 @@
   background-color: #000000;
   color: #ffffff;
   padding: 20px;
+  display: flex;
+  flex-direction: row;
+}
+.jobFirstContainer {
+  width: 30%;
+  display: flex;
+  flex-direction: column;
+}
+.jobSecondContainer {
+  width: 70%;
+}
+.searchContainer {
+  display: flex;
+  align-items: center;
+  background-color: transparent;
+  border: 1px solid #64748b;
+  border-radius: 5px;
+  width: 300px;
+  height: 40px;
+  overflow: hidden;
+}
+
+.searchInput {
+  flex: 1;
+  height: 100%;
+  background-color: transparent;
+  border: none;
+  outline: none;
+  padding: 0 12px;
+  color: #f1f5f9;
+  font-size: 14px;
+}
+
+.searchButton {
+  background-color: #272727;
+  border: none;
+  outline: none;
+  padding: 0 12px;
+  cursor: pointer;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.searchButton .search-icon {
+  color: #f1f5f9;
+  font-size: 18px;
+}
+.retryButton {
+  background-color: #6366f1;
+  color: #ffffff;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 500;
+}
+.profileContainer {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/profile-bg.png');
+  background-size: cover;
+  background-position: center;
+  border-radius: 10px;
+  padding: 20px;
+  width: 90%;
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.profileImage {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.profileName {
+  color: #4f46e5;
+  font-size: 20px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.profileBio {
+  color: #4f46e5;
+  font-size: 14px;
+}
+.profileFailure {
+  height: 30vh;
+  width: 30vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.horizontalLine {
+  width: 90%;
+  height: 1px;
+  background-color: #64748b;
+  margin: 20px 0;
+}
+.no-jobs-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  color: #f8fafc;
+  margin-top: 40px;
+}
+
+.no-jobs-image {
+  width: 250px;
+  margin-bottom: 20px;
+}
+
+.no-jobs-heading {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.no-jobs-description {
+  font-size: 16px;
+  color: #cbd5e1;
+  text-align: center;
+}
+ul {
+  list-style-type: none;
 }
