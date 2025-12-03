@@ -7,6 +7,7 @@ import {Switch, Route, Redirect} from 'react-router-dom'
 import Login from './components/Login'
 import Home from './components/Home'
 import NotFound from './components/NotFound'
+import Jobs from './components/Jobs'
 
 // These are the lists used in the application. You can move them to any component needed.
 /* const employmentTypesList = [
@@ -53,6 +54,7 @@ const App = () => (
   <Switch>
     <Route exact path="/login" component={Login} />
     <Route exact path="/" component={Home} />
+    <Route exact path="/jobs" component={Jobs} />
     <Route path="/not-found" component={NotFound} />
     <Redirect to="/not-found" />
   </Switch>
