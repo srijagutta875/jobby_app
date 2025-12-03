@@ -13,14 +13,22 @@
   width: 100px;
 }
 .itemsList {
+  flex: 1;
   display: flex;
   flex-direction: row;
   align-items: center;
+  justify-content: flex-start;
   list-style-type: none;
   color: #f8fafc;
 }
 .listItem {
   margin-right: 10px;
+}
+.logoutItem {
+  margin-left: auto;
+}
+.itemsList .listItem:nth-child(1) {
+  margin-left: auto;
 }
 .logoutButton {
   color: #f8fafc;

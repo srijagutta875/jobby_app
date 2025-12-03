@@ -3,6 +3,8 @@ import './index.css'
 import {Component} from 'react'
 import Cookies from 'js-cookie'
 
+import {Redirect} from 'react-router-dom'
+
 class Login extends Component {
   state = {username: '', password: '', showerrorMsg: false, errorMsg: ''}
 
@@ -53,6 +55,10 @@ class Login extends Component {
     const {username, password, showerrorMsg, errorMsg} = this.state
     console.log(username)
     console.log(password)
+    const token = Cookies.get('jwt_token')
+    if (token !== undefined) {
+      return <Redirect to="/" />
+    }
     return (
       <div className="loginContainer">
         <div className="loginCard">
