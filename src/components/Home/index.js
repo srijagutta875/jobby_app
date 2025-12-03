@@ -2,6 +2,8 @@ import './index.css'
 
 import {Component} from 'react'
 
+import {Link} from 'react-router-dom'
+
 import Header from '../Header'
 
 class Home extends Component {
@@ -18,7 +20,9 @@ class Home extends Component {
               and potential.
             </p>
             <button className="homeButton" type="button">
-              Find Jobs
+              <Link to="/jobs" className="joblinkItem">
+                Find Jobs
+              </Link>
             </button>
           </div>
         </div>
