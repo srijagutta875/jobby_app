@@ -30,3 +30,7 @@
   border-style: none;
   border-radius: 5px;
 }
+.linkItems{
+  color: inherit;
+  text-decoration: none;
+}

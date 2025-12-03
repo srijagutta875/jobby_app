@@ -1,8 +1,16 @@
 import './index.css'
 
 import {Component} from 'react'
+import Cookies from 'js-cookie'
+import {Link, withRouter} from 'react-router-dom'
 
 class Header extends Component {
+  logoutButton = () => {
+    Cookies.remove('jwt_token')
+    const {history} = this.props
+    history.replace('/login')
+  }
+
   render() {
     return (
       <div className="headerContainer">
@@ -12,14 +20,27 @@ class Header extends Component {
           className="websiteLogo"
         />
         <ul className="itemsList">
-          <li className="listItem">Home</li>
-          <li className="listItem">Jobs</li>
+          <li className="listItem">
+            <Link to="/" className="linkItems">
+              Home
+            </Link>
+          </li>
+
+          <li className="listItem">
+            <Link to="/jobs" className="linkItems">
+              Jobs
+            </Link>
+          </li>
         </ul>
-        <button type="button" className="logoutButton">
+        <button
+          type="button"
+          className="logoutButton"
+          onClick={this.logoutButton}
+        >
           Logout
         </button>
       </div>
     )
   }
 }
-export default Header
+export default withRouter(Header)
