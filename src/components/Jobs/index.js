@@ -191,7 +191,7 @@ class Jobs extends Component {
         alt="failure view"
       />
       <h1>Oops! Something Went Wrong</h1>
-      <p>We cannot seem the page you are looking for.</p>
+      <p>We cannot seem to find the page you are looking for</p>
       <button type="button" onClick={this.retryJobs} className="retryButton">
         Retry
       </button>
@@ -293,7 +293,7 @@ class Jobs extends Component {
             {this.renderProfileSection()}
             <hr className="horizontalLine" />
             <div>
-              <p>Type of Employement</p>
+              <h1>Type of Employment</h1>
               <ul>
                 {employmentTypesList.map(each => (
                   <li key={each.employmentTypeId}>
@@ -310,7 +310,7 @@ class Jobs extends Component {
             </div>
             <hr className="horizontalLine" />
             <div>
-              <p>Salary Range</p>
+              <h1>Salary Range</h1>
               <ul>
                 {salaryRangesList.map(each => (
                   <li key={each.salaryRangeId}>
