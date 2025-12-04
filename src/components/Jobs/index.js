@@ -223,9 +223,7 @@ class Jobs extends Component {
     return (
       <ul>
         {jobDetails.map(each => (
-          <li key={each.id}>
-            <JobCard details={each} />
-          </li>
+          <JobCard key={each.id} details={each} />
         ))}
       </ul>
     )
